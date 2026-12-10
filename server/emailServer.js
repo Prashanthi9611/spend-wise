@@ -421,7 +421,7 @@ const server = http.createServer(async (req, res) => {
       if (token) {
         const { createAuthenticatedClient } = await import('./supabaseClient.js');
         const authClient = createAuthenticatedClient(token);
-        await authClient.auth.signOut().catch(() => {});
+        await authClient.auth.signOut().catch(() => { });
       }
       sendJson(res, 200, { ok: true });
       return;
@@ -467,7 +467,7 @@ const server = http.createServer(async (req, res) => {
         return;
       }
 
-      await client.auth.updateUser({ data: { name, role: data.role } }).catch(() => {});
+      await client.auth.updateUser({ data: { name, role: data.role } }).catch(() => { });
       sendJson(res, 200, { ok: true, user: formatUserResponse(user, data) });
       return;
     }
@@ -1138,12 +1138,11 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-const { port } = getBackendConfig();
-server.listen(port, '127.0.0.1', () => {
+const port = Number(process.env.PORT || getBackendConfig().port);
+server.listen(port, '0.0.0.0', () => {
   const emailMeta = getProviderMeta();
   console.log(
-    `[SpendWise API Server] Listening on http://127.0.0.1:${port} (Email provider: ${
-      emailMeta.provider || 'not configured'
+    `[SpendWise API Server] Listening on http://127.0.0.1:${port} (Email provider: ${emailMeta.provider || 'not configured'
     })`
   );
 });
