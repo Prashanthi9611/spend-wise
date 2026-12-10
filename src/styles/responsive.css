@@ -1,0 +1,143 @@
+@media (max-width: 1180px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-charts-grid,
+  .dashboard-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-budgets-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 920px) {
+  .app-main {
+    margin-left: 0;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .sidebar--open {
+    transform: translateX(0);
+  }
+
+  .sidebar__close {
+    display: inline-flex;
+  }
+
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 35;
+  }
+
+  .topbar {
+    padding: 0 1.15rem;
+  }
+
+  .topbar__menu-btn {
+    display: inline-flex;
+  }
+
+  .app-content {
+    padding: 1.25rem 1.15rem 2rem;
+  }
+
+  .auth-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-brand-panel {
+    padding: 1.75rem;
+  }
+
+  .auth-form-panel {
+    padding: 1.75rem;
+  }
+
+  .monthly-budget-editor {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .kpi-grid,
+  .form-grid-2,
+  .form-grid-3,
+  .category-budgets-grid,
+  .filter-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .spending-chart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .savings-strip {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .savings-strip__metrics {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .savings-strip__metrics > div {
+    align-items: flex-start;
+  }
+
+  .topbar__subtitle {
+    display: none;
+  }
+
+  .hide-sm {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .hide-xs {
+    display: none;
+  }
+
+  .card {
+    padding: 1.05rem;
+  }
+}
+
+
+@media (max-width: 680px) {
+  .chatbot-root {
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .chatbot-panel {
+    width: calc(100vw - 2rem);
+    height: 460px;
+  }
+}
+
+@media (max-width: 680px) {
+  .notif-dropdown {
+    right: -3.2rem;
+    width: calc(100vw - 1.5rem);
+  }
+
+  .test-email-input {
+    width: 100%;
+  }
+}
